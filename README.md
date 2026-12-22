@@ -257,3 +257,42 @@ The analysis reveals that:
 - Anupam Kher has the highest appearance count among the analyzed actors.
 
 This project provided practical experience in Python programming, data cleaning, exploratory data analysis, text processing, statistical analysis, and data visualization.
+## Data Visualizations
+
+The following charts show insights from the Netflix dataset using Python, Pandas and Matplotlib.
+
+### 1. Content Added by Year
+![Content Added by Year](charts/content_added_by_year.png)
+
+### 2. Content Ratings
+![Content Ratings](charts/content_ratings.png)
+
+### 3. Movies Duration
+![Movies Duration](charts/movies_duration.png)
+
+### 4. Movies vs TV Shows
+![Movies vs TV Shows](charts/movies_vs_tv_shows.png)
+
+### 5. Movies vs TV Shows by Year
+![Movies vs TV Shows by Year](charts/movies_vs_tv_shows_by_year.png)
+
+### 6. Ratings Comparison
+![Ratings Comparison](charts/ratings_comparison.png)
+
+### 7. Release by Year
+![Release by Year](charts/release_by_year.png)
+
+### 8. Top Actors
+![Top Actors](charts/top_actors.png)
+
+### 9. Top Countries
+![Top Countries](charts/top_countries.png)
+
+### 10. Top Directors
+![Top Directors](charts/top_directors.png)
+
+### 11. Top Genres
+![Top Genres](charts/top_genres.png)
+
+### 12. Common Description Words
+![Common Description Words](charts/common_description_words.png)
